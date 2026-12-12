@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+
+Sitemap: https://hia.co.il/sitemap.xml
+Sitemap: https://hia.co.il/image-sitemap.xml

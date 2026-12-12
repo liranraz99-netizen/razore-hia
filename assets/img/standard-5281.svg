@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="t"><title id="t">תרשים: תחומי ההערכה המרכזיים בתקן הישראלי לבנייה ירוקה ת״י 5281</title>
+<rect width="420" height="420" fill="#F7F6F2"/><circle cx="210" cy="210" r="70" fill="#1F6B4A"/>
+<text x="210" y="204" font-family="Heebo,Arial" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">ת״י 5281</text><text x="210" y="232" font-family="Heebo,Arial" font-size="15" fill="#fff" text-anchor="middle">בנייה בת קיימה</text>
+<g font-family="Heebo,Arial" font-size="16" fill="#1D2421" text-anchor="middle">
+<circle cx="210" cy="62" r="44" fill="#DCEBD3"/><text x="210" y="68">אנרגיה</text>
+<circle cx="318" cy="106" r="44" fill="#DCEBD3"/><text x="318" y="112">קרקע</text>
+<circle cx="360" cy="214" r="44" fill="#DCEBD3"/><text x="360" y="220">מים</text>
+<circle cx="318" cy="320" r="44" fill="#DCEBD3"/><text x="318" y="326">חומרים</text>
+<circle cx="210" cy="360" r="44" fill="#DCEBD3"/><text x="210" y="366">בריאות</text>
+<circle cx="102" cy="320" r="44" fill="#DCEBD3"/><text x="102" y="326">פסולת</text>
+<circle cx="60" cy="214" r="44" fill="#DCEBD3"/><text x="60" y="220">תחבורה</text>
+<circle cx="102" cy="106" r="44" fill="#DCEBD3"/><text x="102" y="104" font-size="14">ניהול אתר</text><text x="102" y="122" font-size="14">הבנייה</text></g></svg>
