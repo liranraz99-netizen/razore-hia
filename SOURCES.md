@@ -84,3 +84,54 @@
 
 - הטלפון 03-6169988 והדוא״ל mail@hia.co.il הופיעו באתר הישן ואינם מפורסמים כדרך קשר.
 - שמות אנשי הצוות מ־2019 לא פורסמו באתר החדש.
+
+## שלב 3: הרחבת האתר (מרכז תקנים, מאמרים, פרויקטים, ערים)
+
+### מקורות רשמיים למרכז התקנים
+- regs: תקנות התכנון והבנייה (בקשה להיתר, תנאיו ואגרות) (תיקון), בנייה בת־קיימה, תש״ף־2020, באתר gov.il https://www.gov.il/BlobFolder/legalinfo/planning_and_building_regulations/en/green_building_8733.pdf
+- faq: המשרד להגנת הסביבה: שאלות ותשובות על בנייה ירוקה https://www.gov.il/he/Departments/faq/green_building_faq
+- stdisr: המשרד להגנת הסביבה: תקנים בישראל לבנייה ירוקה https://www.gov.il/he/pages/standards_in_israel?chapterIndex=2
+- sii0: מכון התקנים הישראלי: ת״י 5281 חלק 0, דרישות כלליות https://www.sii.org.il/lobby/standardization/standard-page?id=6420
+- sii1: מכון התקנים הישראלי: ת״י 5281 חלק 1, בניינים שאינם בנייני מגורים https://www.sii.org.il/lobby/standardization/standard-page?id=6422
+- sii2: מכון התקנים הישראלי: ת״י 5281 חלק 2, בנייני מגורים https://www.sii.org.il/lobby/standardization/standard-page?id=6425
+- sii33: מכון התקנים הישראלי: ת״י 5281 חלק 3.3, גרעין ומעטפת https://www.sii.org.il/lobby/standardization/standard-page?id=6429
+- amend2024: רשומות: הודעה על גיליון תיקון 2 לת״י 5281 חלק 0 (דצמבר 2024), באתר gov.il https://www.gov.il/BlobFolder/legalinfo/fines-approval-2024-12-17/he/legal-decisions_fines-collection-approval-2024-12-17.pdf
+- history: המשרד להגנת הסביבה: עתודות הבנייה הירוקה בישראל, 2021 https://www.gov.il/blobFolder/reports/green_building_reserves_in_israel/he/green_building_reserves-2021.pdf
+- weights: המשרד להגנת הסביבה: התקן הישראלי לבנייה ירוקה, התייחסות לגגות ירוקים (מצגת) https://www.gov.il/BlobFolder/reports/moag-dapon-323/he/Professional_information_5_teken.pdf
+- lab: משרד הבינוי והשיכון: נוהל פעילות מעבדות הבנייה הירוקה https://www.gov.il/BlobFolder/policy/construction_laboratory_activity_procedure/he/construction_laboratory_activity_procedure.pdf
+- innov: המשרד להגנת הסביבה: מאפייני חדשנות בבנייה ירוקה, מקרי בוחן https://www.gov.il/BlobFolder/policy/pioneer-clauses/he/green_building_innovation-characteristics.docx
+- israc3: הרשות הלאומית להסמכת מעבדות: מסמך TR-0022, גרסה 3 https://www.israc.gov.il/_Uploads/dbsAttachedFiles/1-TR-0022(7).pdf
+- g5282: משרד הבינוי והשיכון: מדריך ת״י 5282, דירוג אנרגטי של בניינים https://www.gov.il/BlobFolder/guide/building/he/is_5282.pdf
+- sii5282: מכון התקנים הישראלי: ת״י 5282 חלק 1, בנייני מגורים https://www.sii.org.il/lobby/standardization/standard-page?id=6441
+- energy: משרד האנרגיה: אנרגיה בבניינים https://www.gov.il/he/pages/building
+- label: הכנסת: תקנות מקורות אנרגיה (סימון אנרגטי של בניינים), 2020 https://fs.knesset.gov.il/23/SecondaryLaw/23_scl_rv_597302.pdf
+- g1045: משרד הבינוי והשיכון: מדריך ת״י 1045, בידוד תרמי של בניינים (2017) https://www.gov.il/BlobFolder/guide/building/he/is_1045.pdf
+- sii1045: מכון התקנים הישראלי: ת״י 1045 חלק 1, בנייני מגורים https://www.sii.org.il/lobby/standardization/standard-page/?id=3795
+- ims: השירות המטאורולוגי: שנה מטאורולוגית אופיינית (TMY) ואזורי אקלים https://ims.gov.il/he/TMY
+- sii1918: מכון התקנים הישראלי: ת״י 1918 חלק 1, נגישות הסביבה הבנויה https://www.sii.org.il/lobby/standardization/standard-page?id=5491
+- g1918: נציבות שוויון זכויות לאנשים עם מוגבלות: ת״י 1918 חלק 3.1 (2023), באתר gov.il https://www.gov.il/BlobFolder/legalinfo/israeli_accessibility_standards/he/sitedocs_tekenyisraeli1918helek3.1.2023.pdf
+- edu_moe: משרד החינוך: עקרונות לתכנון בנייה ירוקה בבתי ספר https://meyda.education.gov.il/files/Pituach/green-building.pdf
+- edu_mep: המשרד להגנת הסביבה: בנייה ירוקה במוסדות חינוך, מדריך תקצוב https://www.gov.il/BlobFolder/reports/edu-institutions/en/green_building_edu.pdf
+- edu_add: משרד החינוך: נספח תוספת לבנייה ירוקה (2024) https://meyda.education.gov.il/files/Pituach/design/green-construction.pdf
+- edu_2026: משרד החינוך: בתי ספר חדשניים ובני קיימה, אמות מידה https://meyda.education.gov.il/files/Pituach/design/design-plan.pdf
+- ta_guide: עיריית תל אביב־יפו: הנחיות מרחביות https://www.tel-aviv.gov.il/Residents/Construction/Pages/planningguidelines.aspx
+- ta_9144: עיריית תל אביב־יפו: תמצית מדיניות בנייה ירוקה להיתרי בנייה (מדיניות 9144) https://www.tel-aviv.gov.il/Residents/Construction/Documents/%D7%AA%D7%9E%D7%A6%D7%99%D7%AA%20%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA%20%D7%91%D7%A0%D7%99%D7%94%20%D7%99%D7%A8%D7%95%D7%A7%D7%94%20%D7%9C%D7%94%D7%99%D7%AA%D7%A8%D7%99%20%D7%91%D7%A0%D7%99%D7%94.pdf
+- ta_pb: עיריית תל אביב־יפו: מפרט לתכנון מבני ציבור, מדיניות הוועדה המקומית https://pb-tlv.tel-aviv.gov.il/specifications/1-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%95%D7%95%D7%A2%D7%93%D7%94-%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%AA-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%99%D7%A4%D7%95-%D7%9C%D7%91/
+- ta_audit: מבקר עיריית תל אביב־יפו: דוח בנייה ירוקה ואנרגיות מתחדשות, 2024 https://www.tel-aviv.gov.il/mevaker/DocLib14/2024/%D7%91%D7%A0%D7%99%D7%94%20%D7%99%D7%A8%D7%95%D7%A7%D7%94%20%D7%95%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%95%D7%AA%20%D7%9E%D7%AA%D7%97%D7%93%D7%A9%D7%95%D7%AA.pdf
+- reform: מינהל התכנון: עיקרי הרפורמה ברישוי הבנייה (תיקון 101) https://www.gov.il/BlobFolder/guide/aboutreform/he/KeyHighlightsConstructionLicensingReform0614.pdf
+- folder: המשרד להגנת הסביבה: תיק דרישות סביבתיות לשלבי רישוי https://www.gov.il/BlobFolder/policy/folder/he/planning_folder.pdf
+- usgbc: המועצה האמריקאית לבנייה ירוקה (USGBC): מערכת הדירוג LEED https://www.usgbc.org/leed
+- stats: המשרד להגנת הסביבה: פרויקטים של בנייה ירוקה, נתונים https://www.gov.il/BlobFolder/reports/green_building_projects/he/green_building_green_building_projects.docx
+
+### מקורות נוספים (מוצגים כטקסט בלבד, ללא קישור יוצא)
+- ynet, 28.08.2012, פתיחת בית הספר נופי ים ותיאור עקרונות התכנון מפי יפתח הררי; בית הספר ברובע סיטי באשדוד (2009): https://www.ynet.co.il/articles/0,7340,L-4272032,00.html
+- כלכליסט, 04.10.2009, השכונה האקולוגית בקיבוץ משמרות (מתכננים: מיכל ויטל ויפתח הררי): https://www.calcalist.co.il/local/articles/0,7340,L-3362823,00.html
+- BREEAM (BRE): https://www.breeam.com (רקע בלבד, טקסט ללא קישור)
+
+### נתונים נוספים
+- משקלות פרקי ת״י 5281 (2011): https://www.gov.il/BlobFolder/reports/moag-dapon-323/he/Professional_information_5_teken.pdf
+- חברות יפתח הררי בוועדות המומחים 120403, 120404, 120411: הקדמת ת״י 5281 חלק 1 (2016), מכון התקנים
+- ת״י 5281 חלק 2 (מגורים, 15/06/2016): https://www.sii.org.il/lobby/standardization/standard-page?id=6425
+- LEED (USGBC): https://www.usgbc.org/leed
+- מאפייני הבנייה הירוקה בעמודי הפרויקטים מוצגים כעקרונות כלליים לפי סוג המבנה ומסומנים ככאלה; אין בהם נתוני דירוג או ביצועים שלא נמצאו במקור.
+- 3 פרויקטים ללא עיר ידועה במקורות (עיר המשטרה, בריכת תלפיות, חברת החשמל גזר) אינם משויכים לעמודי ערים.
