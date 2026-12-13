@@ -138,3 +138,5 @@ table.data th{background:var(--soft)}
 .side-links{list-style:none;padding:0;margin:0}
 .grid.g2{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .card h2.h3{font-size:1.15rem;margin:.2rem 0 .4rem}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
